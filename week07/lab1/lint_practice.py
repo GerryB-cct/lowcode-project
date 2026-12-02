@@ -7,6 +7,7 @@ def add_member(name, tags=None):
     tags.append("new")
     return {"name": name, "tags": tags}
 
+
 def find_member(db_path, name):
     with sqlite3.connect(db_path) as conn:
         return conn.execute(
