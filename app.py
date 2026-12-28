@@ -1,9 +1,11 @@
 from flask import Flask
+from hooks import hooks
 from markupsafe import escape
 from flask import render_template, request
 import re
 
 app = Flask(__name__)
+app.register_blueprint(hooks)
 
 # Replace with your own ~150-word answer.
 ABOUT_TEXT = """\
