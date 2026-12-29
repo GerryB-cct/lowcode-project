@@ -16,13 +16,13 @@ A customer submits the form. This is a webhook, not a poll.
 
 Images of working process:
 
-![Make workflow 1](img/Automation-01a.jpg)
+![Make workflow 1](img/Automation-01a.png)
 
-![Make workflow 2](img/Automation-01b.jpg)
+![Make workflow 2](img/Automation-01b.png)
 
-![Make workflow 3](img/Automation-01c.jpg)
+![Make workflow 3](img/Automation-01c.png)
 
-![Make workflow 4](img/Automation-01d.jpg)
+![Make workflow 4](img/Automation-01d.png)
 
 ## Failure questions
 
@@ -42,11 +42,11 @@ A watcher polls the TO PRINT folder every 5 seconds and when it finds a new phot
 
 Images of the process:
 
-![Popup 1](img/Extended-Popup.jpg)
+![Popup 1](img/Extended-Popup.png)
 
-![Popup 2](img/Extended-Popup2.jpg)
+![Popup 2](img/Extended-Popup2.png)
 
-![Process](img/Extended-process.jpg)
+![Process](img/Extended-process.png)
 
 ### Tests
 
@@ -59,7 +59,7 @@ Images of the process:
 | Very long name | 400 | name is too long (the limit is 100 characters). |
 | Not a JPEG | 400 | The image is not a JPEG. |
 
-![Test results](img/Extended-Tests.jpg)
+![Test results](img/Extended-Tests.png)
 
 ## Stretch goal
 I put a small file into the TO PRINT folder, then removed it and replaced it:
@@ -71,4 +71,4 @@ The same payload twice makes one record, so there is no second popup.
 
 Two photos are "the same" if the filename and the image are both identical. The website puts its submission number in the filename, so a webhook that is sent twice matches.
 
-![Same photo twice](img/Idempotent.jpg)
+![Same photo twice](img/Idempotent.png)
